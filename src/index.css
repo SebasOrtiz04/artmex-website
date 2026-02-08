@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Estilos para el scrollbar */
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  
+  /* Estilos para el agarre del scrollbar */
+  ::-webkit-scrollbar-thumb {
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 3px;
+  }
+  
+  /* Estilos para el fondo del scrollbar */
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  
+  /* Estilos adicionales para otros navegadores */
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(0, 0, 0, 0.2) transparent;
+  }
+
+  /* @keyframes gradient-animation {
+    0% {
+      background-color: #6366f1;
+    }
+    50% {
+      background-color: #7c3aed;
+    }
+    100% {
+      background-color: #10b981;
+    }
+  } */
+  
+  /* .bg-gradient-animation {
+    animation: gradient-animation 5s linear infinite;
+  }
+
+  @keyframes gradient-animation {
+    0% {
+      background-position: 0 0;
+    }
+    100% {
+      background-position: 100% 0;
+    }
+  }
+  
+  .bg-gradient-animation {
+    background-image: linear-gradient(80deg, #6366f1 10%, #7c3aed);
+    background-size: 200% auto;
+    animation: gradient-animation 5s linear infinite;
+  } */
+
+  @keyframes gradient-animation {
+    0% {
+      background-position: -100% 0;
+    }
+    100% {
+      background-position: 200% 0;
+    }
+  }
+  
+  .bg-gradient-animation {
+    background: linear-gradient(80deg, #e8eaf6,#fce4ec,#e8eaf6,#fce4ec,#e8eaf6,#fce4ec);
+    background-size: 200% auto;
+    opacity: 50%;
+    animation: gradient-animation 5s linear infinite;
+  }
+  
